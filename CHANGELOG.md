@@ -11,7 +11,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### 🐛 Bug Fixes
 
 * allow short objects, arrays and ternaries with calls on one line ([1380124](https://github.com/iwf-web/eslint-coding-standard/commit/138012435f83ed90c3059d8e69d5d248c946bb2b))
-* only apply type-aware rules to TypeScript files ([ae55648](https://github.com/iwf-web/eslint-coding-standard/commit/ae556487734861c69443f9d7a82ac32a0937a630))
 * only apply type-aware rules to TypeScript files ([fb39568](https://github.com/iwf-web/eslint-coding-standard/commit/fb39568f03787bc284b71cb992e0b4922e060687))
 
 ## [1.1.1](https://github.com/iwf-web/eslint-coding-standard/compare/1.1.0...1.1.1) (2026-06-25)
