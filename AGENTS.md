@@ -14,9 +14,8 @@ pnpm prepack     # Same as build, via @antfu/ni (`nr build`); runs automatically
 pnpm lint        # Lint the codebase (dogfoods this package's own config)
 pnpm lint:fix    # Lint and auto-fix
 pnpm ts:check    # Type check (tsc --noEmit)
+pnpm test        # Run the tests in test/ (vitest run)
 ```
-
-Note: `pnpm test` is a placeholder that errors — tests are not yet implemented.
 
 ## Architecture
 
