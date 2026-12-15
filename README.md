@@ -90,7 +90,7 @@ Create an `eslint.config.js` (or `eslint.config.ts`) file in your project root:
 #### TypeScript projects
 
 ```js
-import { iwfWebStandardTs } from '@iwf-web/eslint-coding-standard';
+import {iwfWebStandardTs} from '@iwf-web/eslint-coding-standard';
 
 export default iwfWebStandardTs();
 ```
@@ -98,7 +98,7 @@ export default iwfWebStandardTs();
 #### JavaScript-only projects
 
 ```js
-import { iwfWebStandardJs } from '@iwf-web/eslint-coding-standard';
+import {iwfWebStandardJs} from '@iwf-web/eslint-coding-standard';
 
 export default iwfWebStandardJs();
 ```
@@ -108,8 +108,8 @@ export default iwfWebStandardJs();
 Each config is also available as a direct subpath import:
 
 ```js
-import { iwfWebStandardTs } from '@iwf-web/eslint-coding-standard/standard-ts';
-import { iwfWebStandardJs } from '@iwf-web/eslint-coding-standard/standard-js';
+import {iwfWebStandardTs} from '@iwf-web/eslint-coding-standard/standard-ts';
+import {iwfWebStandardJs} from '@iwf-web/eslint-coding-standard/standard-js';
 ```
 
 #### With Custom Options
@@ -117,7 +117,7 @@ import { iwfWebStandardJs } from '@iwf-web/eslint-coding-standard/standard-js';
 You can pass options to override the default configuration:
 
 ```js
-import { iwfWebStandardTs } from '@iwf-web/eslint-coding-standard';
+import {iwfWebStandardTs} from '@iwf-web/eslint-coding-standard';
 
 export default iwfWebStandardTs({
   typescript: {
@@ -131,7 +131,7 @@ export default iwfWebStandardTs({
 You can append additional ESLint flat config objects:
 
 ```js
-import { iwfWebStandardTs } from '@iwf-web/eslint-coding-standard';
+import {iwfWebStandardTs} from '@iwf-web/eslint-coding-standard';
 
 export default iwfWebStandardTs(
   {},

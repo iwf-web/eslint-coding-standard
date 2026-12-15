@@ -23,6 +23,7 @@ export const baseRules: Rules = {
 
   'antfu/top-level-function': ['off'], // Allow using const for React components
   'antfu/consistent-list-newline': ['off'], // Allow compressing lists into multiple items per line
+  'antfu/reasonable-newline': ['off'], // Allow short objects, arrays and ternaries with calls on one line
 
   'react/no-clone-element': ['off'], // Allow using cloneElement (e.g. in FormItems)
   'react/no-children-count': ['off'], // Allow using children count (e.g. in ActionToolbar)
