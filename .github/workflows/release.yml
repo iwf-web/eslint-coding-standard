@@ -5,13 +5,12 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+
 jobs:
   release-please:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      issues: write
-      pull-requests: write
     outputs:
       release_created: ${{ steps.release.outputs.release_created }}
       # Non-empty JSON when release-please created or updated a release PR
@@ -36,8 +35,6 @@ jobs:
     needs: release-please
     if: ${{ needs.release-please.outputs.pr != '' }}
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     # Cosmetic best-effort: rewrites the release-PR commit author to the bot. If
     # the release PR is merged before this runs, its branch is deleted and the
     # checkout below can't fetch it — don't fail the release workflow over that.
